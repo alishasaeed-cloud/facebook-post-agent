@@ -19,7 +19,7 @@ from groq import Groq
 # ----------------------------------------------------------------------------
 GRAPH_VERSION = "v21.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VERSION}"
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-20b"
 
 st.set_page_config(page_title="Facebook Post Agent", page_icon="📣", layout="centered")
 
